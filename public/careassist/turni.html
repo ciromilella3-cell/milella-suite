@@ -3924,8 +3924,8 @@ window.toggleVoceGuidaTurnario = toggleVoceGuidaTurnario;
 
       if (btn) btn.innerHTML = '<span>⏹️</span> <span>Interrompi</span>';
 
-      // Use TTS Edge Elsa Neural if available via endpoint, else Web Speech API
-      var url = 'https://milella-suite-un8j.onrender.com/api/tts-umano?voice=elsa&text=' + encodeURIComponent(testo);
+      // Use TTS Edge Elsa Neural sul server corrente, else Web Speech API
+      var url = '/api/tts-umano?voice=elsa&text=' + encodeURIComponent(testo);
       var a = new Audio(url);
       _audioGuidaTurni = a;
       a.onended = function() {
