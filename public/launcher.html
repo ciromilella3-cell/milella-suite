@@ -2983,7 +2983,7 @@ body::-webkit-scrollbar,
         if (!isPaginaLocale()) return window.location.origin + '/launcher.html';
         var cloud = (window.SUITE_CLOUD_CONFIGURATO || window.SUITE_CLOUD_URL || '').replace(/\/+$/, '');
         if (!cloud || /\/\/(localhost|127\.0\.0\.1|192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/i.test(cloud)) {
-            cloud = 'https://milella-suite-iv93.onrender.com';
+            cloud = 'https://milella-suite.onrender.com';
         }
         return cloud + '/launcher.html';
     }
